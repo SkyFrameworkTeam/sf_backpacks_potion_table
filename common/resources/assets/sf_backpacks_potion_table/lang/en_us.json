@@ -1,0 +1,6 @@
+{
+  "item.sf_backpacks_potion_table.potion_table_upgrade": "Potion Table Upgrade",
+  "item.sf_backpacks_potion_table.potion_table_upgrade.tooltip": "A brewing stand inside your backpack. Keeps brewing while you carry it.",
+  "gui.sf_backpacks_potion_table.tab": "Potions",
+  "gui.sf_backpacks_potion_table.tab.tooltip": "Potion Table"
+}

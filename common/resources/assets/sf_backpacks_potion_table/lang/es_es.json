@@ -1,0 +1,6 @@
+{
+  "item.sf_backpacks_potion_table.potion_table_upgrade": "Mejora de mesa de pociones",
+  "item.sf_backpacks_potion_table.potion_table_upgrade.tooltip": "Un soporte de pociones dentro de la mochila. Sigue destilando mientras la llevas.",
+  "gui.sf_backpacks_potion_table.tab": "Pociones",
+  "gui.sf_backpacks_potion_table.tab.tooltip": "Mesa de pociones"
+}
